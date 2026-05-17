@@ -1,3 +1,5 @@
+package app;
+
 public class GroupItem {
     String name;
     double calories;
