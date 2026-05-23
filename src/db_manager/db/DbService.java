@@ -1,4 +1,4 @@
-package db_manager;
+package db_manager.db;
 
 import java.nio.file.Path;
 import java.sql.SQLException;

@@ -5,4 +5,5 @@ module CalTracker {
 
 
     exports app;
+    exports db_manager.records;
 }
